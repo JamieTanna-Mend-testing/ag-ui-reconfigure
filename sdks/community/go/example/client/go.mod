@@ -5,7 +5,7 @@ go 1.24.4
 replace github.com/ag-ui-protocol/ag-ui/sdks/community/go => ../../
 
 require (
-	github.com/ag-ui-protocol/ag-ui/sdks/community/go v0.0.0-20251226154915-80bb5802eb61
+	github.com/ag-ui-protocol/ag-ui/sdks/community/go v0.0.0-20260721065536-b29af5e18abf
 	github.com/charmbracelet/bubbles v0.21.0
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0

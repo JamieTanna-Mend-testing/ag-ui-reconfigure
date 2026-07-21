@@ -6,7 +6,7 @@ go 1.25.0
 replace github.com/ag-ui-protocol/ag-ui/sdks/community/go => ../../../../../sdks/community/go
 
 require (
-	github.com/ag-ui-protocol/ag-ui/sdks/community/go v0.0.0-20251021131621-9c76f48ac86d
+	github.com/ag-ui-protocol/ag-ui/sdks/community/go v0.0.0-20260721065536-b29af5e18abf
 	github.com/firebase/genkit/go v1.1.0
 	github.com/google/uuid v1.6.0
 )
